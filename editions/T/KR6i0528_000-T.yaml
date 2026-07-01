@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0528/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說諸法勇王經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0822.xml
+    old_id: T17n0822
+hash: sha256:ccc3c8a89cb2ed6de5f367c918e54b6cd97742785d6d5299115648ff5aca49e2
