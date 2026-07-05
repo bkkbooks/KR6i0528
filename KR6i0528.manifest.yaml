@@ -37,9 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0528_000.yaml, hash: 'sha256:ccc3c8a89cb2ed6de5f367c918e54b6cd97742785d6d5299115648ff5aca49e2'}
-  - {seq: 1, filename: KR6i0528_001.yaml, hash: 'sha256:0b28035f2c77f0713d0755af37428adbc309c0621c93a683f3ece182b203f413'}
+  - {seq: 1, filename: KR6i0528_001.yaml, hash: 'sha256:92a92d705e7b943c4850dcbf05c2ae37ce84c7000e180bee89332aa265a94195'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0528_001.markers.yaml, hash: 'sha256:4f955fbbb3096c1576736aefa8a5ec7ebf19e23980089ee44d63204128f823a5'}
+  - {seq: 0, role: markers, filename: assets/KR6i0528_000.markers.yaml, hash: 'sha256:c45e55c615578fa6762586fa65fd68b206a3f2aff72048469129ede366f1c9f5'}
+  - {seq: 1, role: markers, filename: assets/KR6i0528_001.markers.yaml, hash: 'sha256:2c12c59dabfa9efee2f4b4e8baf10b93aee849c14f1743f2d5ffdea0f7ea6602'}
 table_of_contents:
 - ref:
     seq: 1
@@ -51,7 +52,4 @@ table_of_contents:
   label: 佛說諸法勇王經
   type: juan
   level: 1
-hash: sha256:4428143767e5ba28137b54041b7cc99341fc88bddbc1189159425b66278206dd
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c15193d27460eb96ed211778028e50045728efc8e3fa2c4af44c91086c0aaa46
