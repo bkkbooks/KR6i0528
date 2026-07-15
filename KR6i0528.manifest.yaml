@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0528/v1
 canonical_location: https://kanripo.org/bkk/KR6i0528/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說諸法勇王經
   identifiers:
@@ -37,10 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0528_000.yaml, hash: 'sha256:ccc3c8a89cb2ed6de5f367c918e54b6cd97742785d6d5299115648ff5aca49e2'}
-  - {seq: 1, filename: KR6i0528_001.yaml, hash: 'sha256:92a92d705e7b943c4850dcbf05c2ae37ce84c7000e180bee89332aa265a94195'}
+  - {seq: 1, filename: KR6i0528_001.yaml, hash: 'sha256:e51400247ba0020b9ba3dc04c419f3c66f7c807055ecb4c6b68df9c3cd623641'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0528_000.markers.yaml, hash: 'sha256:c45e55c615578fa6762586fa65fd68b206a3f2aff72048469129ede366f1c9f5'}
-  - {seq: 1, role: markers, filename: assets/KR6i0528_001.markers.yaml, hash: 'sha256:2c12c59dabfa9efee2f4b4e8baf10b93aee849c14f1743f2d5ffdea0f7ea6602'}
+  - {seq: 1, role: markers, filename: assets/KR6i0528_001.markers.yaml, hash: 'sha256:46543a694a0f5222492861168de93f1f0326c04259832d29195018d7a8f4cfac'}
 table_of_contents:
 - ref:
     seq: 1
@@ -52,4 +52,7 @@ table_of_contents:
   label: 佛說諸法勇王經
   type: juan
   level: 1
-hash: sha256:c15193d27460eb96ed211778028e50045728efc8e3fa2c4af44c91086c0aaa46
+hash: sha256:89e07ba1f8b119cda53f28e431b7ce8e162790654259e1da6cafb83d7a6fe56f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
